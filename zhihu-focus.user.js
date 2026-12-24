@@ -4,6 +4,7 @@
 // @version      2.2.1
 // @description  首页只保留 Logo、搜索和快捷入口；关注页精简导航并隐藏热搜
 // @author       Ethkuil
+// @license      LicenseRef-MITNC-1.0 (MIT + NO CLAUDE)
 // @homepageURL  https://github.com/Ethkuil/zhihu-focus
 // @supportURL   https://github.com/Ethkuil/zhihu-focus/issues
 // @updateURL    https://raw.githubusercontent.com/Ethkuil/zhihu-focus/main/zhihu-focus.user.js
@@ -12,6 +13,7 @@
 // @run-at       document-start
 // @grant        none
 // ==/UserScript==
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
 (() => {
   'use strict';
